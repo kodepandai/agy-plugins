@@ -13,7 +13,13 @@ Includes:
 
 ## Installation
 
-Clone this repository, then install the plugin you want with `agy plugin install`:
+Install directly from GitHub with `agy plugin install`:
+
+```bash
+agy plugin install https://github.com/kodepandai/agy-plugins/tree/main/plugins/senior-advisor
+```
+
+Or install from a local clone:
 
 ```bash
 git clone https://github.com/kodepandai/agy-plugins.git
