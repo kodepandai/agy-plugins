@@ -1,0 +1,14 @@
+{
+  "name": "openspec",
+  "version": "1.0.0",
+  "description": "OpenSpec experimental workflow skills (customized to sync specs and delete completed change folders instead of creating an archive/ folder).",
+  "author": {
+    "name": "Kodepandai",
+    "url": "https://github.com/kodepandai"
+  },
+  "homepage": "https://github.com/kodepandai/agy-plugins",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kodepandai/agy-plugins"
+  }
+}
