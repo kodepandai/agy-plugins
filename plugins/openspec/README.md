@@ -11,6 +11,13 @@ In **this customized version**, archiving **does not create an `archive/` folder
 - If an empty `archive/` folder (or one containing only `.gitkeep` from `openspec init`) already exists, it is cleaned up automatically with `rmdir`.
 - Ideal for teams that rely on Git history for past changes and want to keep `openspec/changes/` clean without accumulated archive folders.
 
+## Built-in Change Prefix Rules (`rules/AGENTS.md`)
+
+This plugin also ships an always-on rule defining three change-naming conventions:
+- **`milestone-<nn>-<slug>`**: Cross-change epic/roadmap tracker (records locked decisions and child changes, no delta specs; cannot be archived until all child changes are done).
+- **`rollout-<nn>-<slug>`**: Non-code operational checklist (e.g., production release, DB push, env/domain config, announcements; requires owner + completion evidence per task; cannot be archived until all tasks are verified done).
+- **No prefix**: Standard implementation change with delta specs.
+
 ## Included Skills (11)
 
 - `openspec` — Entry point, status overview, and config guidance
