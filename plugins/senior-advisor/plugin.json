@@ -1,0 +1,14 @@
+{
+  "name": "senior-advisor",
+  "version": "1.0.0",
+  "description": "Enforces agent humility and automatic escalation to a read-only Senior Advisor subagent when stuck or facing high-risk decisions.",
+  "author": {
+    "name": "Kodepandai",
+    "url": "https://github.com/kodepandai"
+  },
+  "homepage": "https://github.com/kodepandai/agy-plugins",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kodepandai/agy-plugins"
+  }
+}
